@@ -1678,3 +1678,4 @@ ts_utc,race,event,side,flip,against,ask,ours,edge,fee,upto,how,pct,margin,count_
 2026-12-01T12:37:10Z,2026-H-MN-01,ended,R,0,0,0.016,,,,,,,,,,
 2026-12-01T12:39:10Z,2026-H-MN-01,board,R,0,0,0.017,0.4115,0.3933,0.0012,0.365,NO KXHOUSERACE-MN01-26-D,98.8,0.1,0.17,0.12,v1
 2026-12-02T02:12:42Z,2026-H-MN-01,board,R,0,0,0.005,0.4115,0.4062,0.0003,0.365,NO KXHOUSERACE-MN01-26-D,98.8,0.1,0.17,0.12,v1
+2026-12-04T00:57:40Z,2026-H-MN-01,ended,R,0,0,0.005,,,,,,,,,,
